@@ -1,0 +1,46 @@
+﻿  Array.cpp
+  MyVector.cpp
+C:\Users\ivanr\source\repos\MyVector\MyVector\Array.h(28,1): error C2143: синтаксическая ошибка: отсутствие ";" перед "}"
+  (компиляция исходного файла "Array.cpp")
+      C:\Users\ivanr\source\repos\MyVector\MyVector\Array.h(28,1):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\ivanr\source\repos\MyVector\MyVector\Array.h(6,7):
+          при компиляции шаблона класса "Array"
+  
+C:\Users\ivanr\source\repos\MyVector\MyVector\Array.h(27,5): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "Array.cpp")
+  
+C:\Users\ivanr\source\repos\MyVector\MyVector\Array.h(39,1): error C2760: синтаксическая ошибка: непредвиденный элемент "}". Ожидается ";"
+  (компиляция исходного файла "Array.cpp")
+  
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(58,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(60,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244: =: преобразование "double" в "T", возможна потеря данных
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:         with
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:         [
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:             T=int
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:         ]
+      C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(62,19):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "MyVector<int>"
+          C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(27,1):
+          во время компиляции функции-члена класс шаблон "MyVector<int>::MyVector(void)"
+              C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(62,19):
+              см. первую ссылку на MyVector<int>::MyVector "main"
+  
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244: =: преобразование "double" в "T", возможна потеря данных
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:         with
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:         [
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:             T=char
+C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31): warning C4244:         ]
+      C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(32,31):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(65,20):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "MyVector<char>"
+          C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(27,1):
+          во время компиляции функции-члена класс шаблон "MyVector<char>::MyVector(void)"
+              C:\Users\ivanr\source\repos\MyVector\MyVector\MyVector.cpp(65,20):
+              см. первую ссылку на MyVector<char>::MyVector "main"
+  
+  Создание кода...
